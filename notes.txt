@@ -737,3 +737,37 @@ Class - 17
             -> https://d274cmdd0goq94.cloudfront.net/wp-content/uploads/2022/01/3.jpeg
 
             -> https://images.velog.io/images/kevinkim2586/post/20923cbf-a83e-4857-968f-0b6dffde9a8d/Screen%20Shot%202021-01-14%20at%202.27.47%20PM.png
+
+
+Class - 18
+==========
+
+    -> JSON File / Data Management 
+
+        -> Weather APIs typically deliver data in developer-friendly 
+        formats like JSON or XML.
+
+        -> https://docs.tomorrow.io/reference/weather-forecast
+
+        -> NOTE: JSON is Widely Used In Application Development (API's)
+
+    -> Python has provided "json" module to work with JSON Data i.e JSON Files 
+
+        -> Python's built-in json module allows you to serialize 
+        (convert Python objects into JSON) and 
+        deserialize (parse JSON back into Python objects)
+
+    
+    -> The main functionalities of the json module are:
+
+        -> json.dump() - Serializes a Python object to a JSON-formatted file 
+        (writes to a file pointer)
+
+        -> json.load()	Deserializes a JSON-formatted file to a Python object 
+        (reads from a file pointer)
+
+        -> json.dumps()	Serializes a Python object to a JSON-formatted string 
+        ("dump string")
+
+        -> json.loads()	Deserializes a JSON-formatted string to a Python object 
+        ("load string")
