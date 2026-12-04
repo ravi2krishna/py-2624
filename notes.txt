@@ -771,3 +771,40 @@ Class - 18
 
         -> json.loads()	Deserializes a JSON-formatted string to a Python object 
         ("load string")
+
+    
+    -> After Executing 14_file_manage/app.py Program 
+    We Can Confirm Data Is Being Stored "Permanently"
+    
+    -> NOTE: Build Ecommerce Product Inventory System and Store Products On Disk 
+
+
+Class - 19
+==========
+
+    -> After Executing 14_file_manage/app.py Program 
+    We Can Confirm Data Is Being Stored "Permanently"
+    
+    -> NOTE: Build Ecommerce Product Inventory System and Store Products On Disk 
+
+
+    -> Exception Handling 
+
+        -> Exception: It's An ERROR, which might occur during program execution 
+
+        -> By Default When Python Encounters Errors/Exceptions,
+        It Abruptly "STOPS" the program execution 
+
+        -> NOTE: When End Users Looks At Errors Like
+        TypeError: unsupported operand type(s) for /: 'int' and 'str'
+        They Don't Know What The Issue Is and Also Stopping 
+        Program(App) Abruptly Causes Confusion Too
+
+        -> To Change the Default behavior of Exception Handling,
+        and handle the Exceptions your way, we need following 
+
+            -> try: used to keep the code, that will cause error 
+
+            -> except: used to keep the code, that should run when error occurs 
+
+    

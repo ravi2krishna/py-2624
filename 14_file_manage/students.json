@@ -1,0 +1,20 @@
+{
+  "101": {
+    "name": "Mike",
+    "scores": [
+      90
+    ],
+    "skills": [
+      "python"
+    ]
+  },
+  "102": {
+    "name": "John",
+    "scores": [
+      90
+    ],
+    "skills": [
+      "devops"
+    ]
+  }
+}
