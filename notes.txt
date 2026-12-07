@@ -808,3 +808,224 @@ Class - 19
             -> except: used to keep the code, that should run when error occurs 
 
     
+Class - 20
+==========
+
+    -> Exceptions Continued 
+
+        -> else: used to keep the code that should run, 
+        if No Exception was raised in try block
+
+        -> finally: used to keep the code that should run, 
+        whether an exception raised or not 
+
+            -> DB / Files -> closing connections will be in done in finally block 
+            
+        -> raise: Used To Trigger Exceptions 
+
+    
+        -> Earlier we worked with In built Exceptions provided as part of 
+        python standard library (ZeroDivisionError, IndexError, ValueError, TypeError etc)
+
+            -> https://docs.python.org/3/library/exceptions.html 
+
+
+        -> But sometimes you need your "own custom errors" that describes a situation 
+        Specific to your program 
+
+        -> You create a custom exception by "defining a class" that inherits 
+        from Python’s built-in "Exception" class. 
+        This concept is connected to inheritance.
+
+        -> NOTE: programmers are encouraged to derive new exceptions from the Exception class
+
+        -> NOTE: All user-defined exceptions should also be derived from Exception class.
+
+            -> Syntax
+
+                class MyCustomError(Exception):
+                    pass 
+
+    
+
+
+    -> OOP - Object Oriented Programming 
+
+        -> OOP, or Object-Oriented Programming, is a programming model/paradigm 
+        that organizes code around "objects" 
+
+            -> Car is an object
+
+            -> Phone is an object
+
+            -> Person is an object 
+
+    -> Earlier (Functional Style)
+
+        -> Writing Long List Of Instruction (task oriented)
+
+    -> Moving Forward 
+
+            -> Thinking in terms of real world entities (objects)
+
+                -> Object - Data (attributes/variables)
+
+                -> Object - Behavior (methods/functions)
+
+            -> Writing Code That Follows Object Oriented Design Principals 
+
+                -> Focus is on objects and their relationships, not just functions(tasks)
+
+    -> NOTE: Compare Functional Programming vs OOP 
+
+                            Functional Style                        Object Oriented Style 
+
+    -> Focus                Step by step functions                  Real World Objects 
+
+    -> Data & Function      Separate                                Combined inside a class 
+
+    -> Code Organization    One Big Script                          Multiple Reuseable Classes 
+
+    -> Reusability          Harder                                  Easy as for Inheritance
+
+    -> Maintenance          Complex as code grows                   More Cleaner 
+
+
+    -> Four Pillars Of OOPS
+
+        -> Inheritance 
+
+            -> Using Inheritance we get "Reusability"
+
+        -> Encapsulation 
+
+            -> Binding Data & Behavior Together with Data Hiding 
+
+        -> Abstraction 
+
+            -> Hiding Complexity, and show only what user needs 
+
+        -> Polymorphism 
+
+            -> For Extensibility, One Entity has multiple forms 
+
+    
+    -> To Work With OOP, We Need To Know Following Concepts 
+
+        -> Classes 
+
+        -> Objects 
+
+        -> Methods 
+
+        -> Constructors
+
+        -> Instance Members: Instance variables & Instance Methods 
+
+        -> Class Members: Class variables & Class Methods 
+
+        -> Static Members: Static Methods 
+
+        -> OOP Principals 
+
+            -> Inheritance 
+
+            -> Encapsulation 
+
+            -> Abstraction 
+
+            -> Polymorphism
+
+
+   -> Object 
+
+        -> In Terms Of Real World, Everything is an object 
+
+        -> Every Object Has Two Entities 
+
+            -> An Object "HAS" Something like Characteristics / Properties 
+
+                -> Car HAS brand 
+                -> Car HAS price 
+                -> Car HAS color 
+                -> Car HAS etc 
+
+                -> NOTE: In Technical they are Variables
+
+
+            -> An Object "DOES" Something like Behaviors / Actions 
+
+                -> Car DOES drive forward
+                -> Car DOES drive backward
+                -> Car DOES sound horn 
+                -> Car DOES etc 
+
+                -> NOTE: In Technical they are Methods  
+
+        -> NOTE: How To Create Objects ? 
+
+            -> We Need Classes, To Create Objects 
+
+        
+
+    -> Class
+
+        -> A class is a "Blueprint" for creating objects 
+
+        -> A class will define, what Characteristics & Behaviors, an object should posses 
+
+        -> NOTE: A Car class can define 
+
+            -> What can a car have 
+
+            -> What can a car do   
+
+        -> NOTE: Without Classes, Objects Cannot Exist
+
+    
+    -> Class: 
+        
+        -> https://s3.amazonaws.com/gc-p/screenshots/pics/68446cebb1c92aa555eca8fbff217689/large.jpg
+
+    -> Objects 
+
+        -> https://cdn.mos.cms.futurecdn.net/Drifb4WGUoCj2gVUo2BQnG-1540-80.jpg
+
+        -> https://carindia.in/wp-content/uploads/2020/06/new-BMW-M5-and-M5-Competition-web1.jpg
+
+    
+    
+    -> Methods 
+
+        -> A Method is block of code, which performs a task 
+        Associated With Classes and Objects
+
+        -> A Function Is Block Of Code, Which Performs a task 
+        NOT Associated With Classes and Objects
+
+    
+    -> Methods will be inside the class 
+
+        ->                      Functions                           Methods
+
+        How To Call             function_name(args)                 object.method_name(args) / Class.method_name(args)
+
+        Belongs To              independent                         object / class 
+
+        Defined Using           def function_name                   def method_name (but inside class)  
+
+
+    -> Syntax 
+
+        -> Create Class 
+        class ClassName:
+            # Characteristics - variables
+            # Behaviors - methods 
+
+        -> Create Object 
+        object = ClassName()
+
+        -> Create Method
+        class ClassName:
+            def method_name():
+                statements 
