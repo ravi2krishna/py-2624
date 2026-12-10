@@ -1172,3 +1172,93 @@ Class - 21
                 -> NOTE: Accessing instance data inside a class method gives error 
 
             -> Called using ClassName.method()
+
+
+Class - 22
+==========
+
+    -> Static Members(Not Associated With Classes and Objects)
+
+            -> NOTE: In python we don't have Static Variables 
+
+            -> In other languages like java static variable is equivalent to Class Variable 
+
+            -> Static Variable In Other Languages == Class Variable In Python
+
+        -> Static Methods 
+
+            -> Static Methods are not bound to either class or object 
+
+            -> Static Methods does not depend on instance variable or class variable 
+
+            -> Not a commonly used method 
+
+            -> Declared used @staticmethod decorator 
+
+            -> These Methods Don't take self or cls as first parameter 
+
+            -> NOTE: Behaves like a normal function, but inside a class  
+
+            -> Used as utilities / helper functions 
+
+            -> Called Using ClassName
+
+
+    -> Inheritance
+
+        -> Inheritance is a core OOP concept where a new class, 
+        called a subclass or child class, acquires the 
+        Properties(Variables) and Behaviors(Methods) from an 
+        existing class, called as Super Class or Parent Class.
+
+        -> NOTE: Main purpose of Inheritance is CODE Reusability.
+
+        -> Syntax 
+
+            class Parent:
+                pass 
+
+            class Child(Parent):
+                pass 
+
+
+    -> Types Of Inheritance
+
+        -> Single Level Inheritance
+
+            -> One Parent -> One Child 
+
+        -> Multi Level Inheritance
+
+            -> GrandParent -> Parent -> Child 
+
+        -> Multiple Inheritance
+
+            -> Multiple Parents -> One Child 
+
+        -> Hierarchical Inheritance
+
+            -> One Parent -> Multiple Child 
+
+        -> Hybrid Inheritance
+
+            -> Combination Of Multiple and Hierarchical
+
+
+    
+    -> Encapsulation 
+
+        -> Encapsulation is a core concept in object-oriented programming (OOP) that "binds"
+        Properties(Variables) and Behaviors(Methods) into a single unit called "Class".
+
+        -> NOTE: Binding Of Properties(Variables) and Behaviors(Methods) is done in Classes 
+
+            -> https://www.cincom.com/wp-content/uploads/2025/08/ENCAPSULATION-01.webp
+
+        -> NOTE: You're Using A Class Means, You're Implementing Encapsulation 
+
+        -> Encapsulation process also involves "restricting" direct access to an 
+        object's internal state, which is a principle known as "data hiding" 
+
+        -> While Python does not have strict access modifiers like "public", "private" or "protected" 
+        keywords found in some other languages(java, c++), 
