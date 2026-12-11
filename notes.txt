@@ -1262,3 +1262,86 @@ Class - 22
 
         -> While Python does not have strict access modifiers like "public", "private" or "protected" 
         keywords found in some other languages(java, c++), 
+
+
+Class - 23
+==========
+
+    -> Hiding Data 
+
+            -> We have public access 
+
+                -> Without any special naming conventions or prefixes 
+                are considered as public and can be accessed from anywhere i.e No Restrictions
+
+            -> We have private access 
+
+                -> prefixed with a double underscore (__)
+
+                -> cannot be accessed from outside 
+            
+            -> We have protected access 
+
+                -> prefixed with a single underscore (_)
+
+                -> cannot be accessed from outside, but can be accessed in sub classes  
+
+        -> NOTE: The Prefixes like __ and _ are signals to other Developers that 
+        the attributes are intended for internal use only
+
+
+
+
+    -> Abstraction 
+
+        -> Abstraction is a core concept in object-oriented programming (OOP) that 
+        "Hides Complex Implementation Details" and Shows Only The Essential
+        Features Of An Object To User 
+
+        -> Hiding implementation: means "hiding the internal workings" 
+        and present a simplified view. 
+
+
+        -> From ATM Perspective 
+
+            -> No Abstraction 
+
+                -> https://images.interestingengineering.com/img/iea/r1OrdNR46n/atm-inside-tenerife-img-8732.JPG
+
+            -> With Abstraction
+
+                -> https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2021/02/sbi-atm-withdrawal-1pti-1612511526.jpg
+
+        
+        -> For example, when using an ATM, 
+        you only  interact with a simple interface (card, PIN, cash dispenser) without needing 
+        to know the complex process of backend banking operations that occur. 
+
+
+    -> How To achieve Abstraction In Python 
+
+        -> Using "Abstract Classes" & "Abstract Methods" 
+
+    -> NOTE: Till now what ever the classes we created so far, are Concrete Classes 
+
+        -> An Abstract Class In Python Functions as a "blueprint" for Other Classes,
+        defining a common structure that subclasses must adhere to.
+
+        -> NOTE: Abstract Classes help you enforce Contract Like Behaviors (Bind By Contracts)
+        
+        -> NOTE: Abstract Class cannot be instantiated directly, meaning you 
+        cannot create objects to Abstract Class 
+
+        -> Abstract classes are Implemented in Python Using 
+        "abc" module (Abstract Base Class)
+
+            -> from abc import ABC, abstractmethod 
+
+        -> NOTE: To Achieve abstraction, Create a class that inherits from ABC, 
+        inside this class define one or more abstract methods using @abstractmethod decorator  
+
+            -> NOTE: abstract methods have declarations, but no implementation 
+            they typically contain only pass 
+        
+        -> NOTE: Abstraction in OOP is a principle that involves 
+        "hiding" complex "implementation"
