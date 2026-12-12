@@ -1345,3 +1345,69 @@ Class - 23
         
         -> NOTE: Abstraction in OOP is a principle that involves 
         "hiding" complex "implementation"
+
+
+Class - 24
+==========
+
+    -> Abstraction Continued
+
+        ->  Implement Subclasses: Create Concrete Subclasses (Regular Classes)
+            that inherit from abstract class, these Subclasses must Implement 
+            all abstract methods which are defined in abstract class.
+            If a subclass fails to Implement any abstract method, it will also
+            become abstract class and cannot be instantiated
+
+    
+    -> Polymorphism 
+
+        -> Polymorphism is a core concept in object-oriented programming (OOP) that 
+        Gives The Ability To Take "Multiple/Many Forms" 
+
+        -> Polymorphism Is derived from Greek Work 
+            
+            -> Poly means Many 
+
+            -> Morphs Means Forms 
+
+            -> This Ability gives an Entity to behave differently based on the context it is used 
+
+
+        -> BAT:
+
+            -> Sports: A Thing Which Is Used For Hitting Ball 
+
+            -> Animals: A Flying Mammal 
+
+        -> https://phptutorial.net/wp-content/uploads/2021/03/PHP-Polymorphism-Abstract-Class.svg
+
+        -> https://i.pinimg.com/736x/82/a1/d0/82a1d0f1c4f21a4ebb8544c6f90435f9.jpg
+
+    
+        -> NOTE: To Implement Polymorphism We Have Techniques Like 
+
+            -> Method Overloading 
+
+            -> Method Overriding 
+
+        
+        -> Method Overloading 
+
+            -> Method Overloading is the ability to define multiple methods 
+            with same name, but different number of parameters, types of parameters 
+            and order of parameters 
+
+            -> https://media.licdn.com/dms/image/v2/D5612AQFCbTOnfX5Vmg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1705375013206?e=2147483647&v=beta&t=GUFAPU8JiBNDHXXITJd73TFJwb4fgmeE4DPW6UiiY9A
+
+            -> NOTE: Python Doesn't Support Method Overloading 
+
+
+        -> Method Overriding 
+
+            -> When A Subclass Provides New Implementation 
+            For A Method That Already Exists In Parent Class 
+            We Call It As Method Overriding 
+
+            -> Polymorphism In Real World Application 
+                
+                -> https://images.news18.com/ibnlive/uploads/2018/02/Amazon-India-UPI-Payment-Option.jpg    
